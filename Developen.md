@@ -2,7 +2,12 @@
 
 ## opzetten Gatsby en Hygraph
 
-Mijn project ben ik begonnen met het instaleren van gatsby en die te connecten met hygraph, ik heb hygraph namelijk gekozen aangezien ik die nog nooit had gelinked met een project omdat in het groepje van vervoerregio iemand anders die taak opzich had genomen. Een gatsby project heb ik aangemaakt door de volgende code in mijn command line te doen `npm install -g gatsby-cli` door dit te doen word gatsby geinstalleerd op mijn desktop, vervolgens heb ik mijn pagina gelinked met de hygraph met deze code, Hier geef ik de key van Hygraph (de key staat in de .env dus is hij hier niet zichtbaar.
+Mijn project ben ik begonnen met het instaleren van gatsby en die te connecten met hygraph, ik heb hygraph namelijk gekozen aangezien ik die nog nooit had gelinked met een project omdat in het groepje van vervoerregio iemand anders die taak opzich had genomen. Een gatsby project heb ik aangemaakt door de volgende code in mijn command line te doen `npm install -g gatsby-cli` door dit te doen word gatsby geinstalleerd op mijn desktop, vervolgens heb ik mijn pagina gelinked met de hygraph met deze code, Hier geef ik de key van Hygraph (de key staat in de .env dus is hij hier niet zichtbaar).
+
+```js
+const IndexPage = ({ data }) => {
+  const websites = data.website.websites;
+```
 
 ```js
 /**
@@ -76,6 +81,10 @@ Vervolgens toon ik deze data met de volgende HTML code. Hier maak ik een soort f
           ))}
         </ul>
 ```
+
+## Nieuwe pagina aanmaken in Gatsby
+
+Het is erg makkelijk om in een Gatsby een nieuwe pagina aan te kunnen maken, het enige wat ik namelijk moet doen is een nieuw .js bestand aan maken en die noemen naar de nieuwe pagina die ik nodig heb, in dit geval was dat de [info pagina](https://github.com/DaanCarst/choices-choices-the-tech-stack/blob/main/src/pages/info.js).
 
 
 
