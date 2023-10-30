@@ -2,6 +2,17 @@
 
 De ontwerp fase was erg makkelijk aangezien in ik het ontwerp heb gebruikt van de vorige sprint en de opdrachtgever niet veel feedback punten had op het design zelf. Hierom ben ik dus verder gegaan met het design van de eerdere sprints.
 
+## Userflow
+### Briefing (ontwerpkeuzes)
+Tijdens de briefing op de eerste dag van deze sprint hebben we de twee huidige designs die in het vorige semester als eind pruduct waren ingeleverd vergeleken met elkaar. We kwamen tot de conclusie dat flow van de website erg traag was. Vooral de stappen die je moest doorgaan op de website namen je niet erg mee. We spraken af dat we hier over na zouden denken en een verbeterd design zouden maken. 
+
+### Testen (ontwerpkeuzes)
+Op woensdag 27 september hebben wij ons Figma design getoond aan Martijn van GRRR. We zijn stap voor stap door het prototype van de website gegaan en hebben hier feedback over gevraagd. Martijn vertelde ons dat het op dit moment erg belangerijk was om rekening te houden met de belangen van de eindgebruiker en de wensen van de opdrachtgever. We waren al een eind op weg, maar door langer na te denken over wie de doelgroep is volgens ons en de opdracht gever kunnen we bepaalde pagina's op een andere manier inzetten. 
+
+Tips: De (side) navbar is overbodig, de huidige staat van de homepagina kan verbeterd of veranderd worden, probeer de informatie van de huidige homepagina op een andere manier te verwerken
+
+Wij gaan deze feedback uitwwerken.
+
 ## Figma
 ### Vorige ontwerpen:
 Het ontwerp dat in het vorige semester werd gebruikt en favoriet van de opdrachtgever.
